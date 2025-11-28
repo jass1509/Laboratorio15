@@ -81,10 +81,11 @@ function ejercicio15() {
   document.querySelector("main").appendChild(clon);
 }
 function ejercicio16() {
-  const ul = document.querySelector("ul");
-  const ultimo = ul.lastElementChild;
-  ul.prepend(ultimo);
+  const ul = document.getElementById("miLista");
+  const ultimoLi = ul.lastElementChild;
+  ul.prepend(ultimoLi);
 }
+
 function ejercicio17() {
   const cont = document.getElementById("contenedor");
   const lista = Array.from(cont.querySelectorAll("p"));
