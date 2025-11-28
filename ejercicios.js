@@ -1,34 +1,41 @@
 function ejercicio3() {
   const h2 = document.querySelector("h2");
   console.log(h2.textContent);
+  alert("mostrar primer h2 en concsola");
 }
 function ejercicio4() {
   document.querySelectorAll("p").forEach(p => {
     p.textContent = "Texto actualizado dinámicamente";
   });
+  alert("cambiar todos los <p> aactualizando dinamicamente");
 }
 function ejercicio5() {
   const img = document.querySelector("img");
-  img.src = "https://via.placeholder.com/200";
-  img.alt = "Imagen cambiada desde JS";
+  img.src = "2images.jpg";   
+  img.alt = "Imagen cambiada a 2images.jpg";
 }
+
 function ejercicio6() {
   document.querySelectorAll("li").forEach(li => {
     li.classList.add("resaltado");
     li.classList.remove("oculto");
   });
+  alert("añadir realtado a todoslos lo y elimianr oculto");
 }
 function ejercicio7() {
-  const ul = document.getElementById("miLista");
+  id=prompt("ingresa el id del ul");
+  const ul = document.getElementById(id);
   for (const li of ul.children) {
     console.log(li.textContent);
   }
+alert("se mostro en consola el texto de cada li con elid indicado");
 }
 function ejercicio8() {
   const colores = ["lightblue", "lightgreen", "pink", "yellow", "orange"];
   document.querySelectorAll("div").forEach((div, i) => {
     div.style.backgroundColor = colores[i % colores.length];
   });
+  alert("se cambio el color de fondo de cada div");
 }
 function ejercicio9() {
   const p = document.createElement("p");
